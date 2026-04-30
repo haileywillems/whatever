@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            background-image: url(images/image_art.jpg); 
+            background-size: cover;
+        }
+        img{
+            margin: 20px;
+            cursor: pointer;
+        }
+        a:link{
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+        }
+        a:hover{
+            color: rgb(244, 235, 218);
+        }
+
+        header{
+            background-color: rgb(255, 202, 155);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            /* min-height: 10vh; */
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        #area{
+            padding-top: 15px;
+            box-shadow: 0 0 45px 10px rgb(39, 19, 4) inset;
+            min-height: 75vh;
+        }
+        .name{
+            margin: 6px;
+        }
+        h1{
+            font-size: 50px;
+            padding: 20px;
+        }
+        nav{
+            width: 100%;
+            text-align: center;
+            padding-bottom: 10px;
+        }
+        ul, li{
+            display: inline;
+            padding-left: 10px;
+            padding-right: 10px;
+            font-size: 1.3em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img class="name" src="images/Black and White Minimalist Elegant Classic Typography Beauty Cosmetics Brand Logo.png" alt="My Name" width="400px" height="75px">
+            <nav>
+            <ul>
+                <li><a href="http://127.0.0.1:5500/Week-19/Day-5/portfolio.html" target="_blank">Home</a></li>
+                <li>|</li>
+                <li><a href="http://127.0.0.1:5500/Week-19/Day-5/projects.html" target="_blank">Projects</a></li>
+                <li>|</li>
+                <li><a href="http://127.0.0.1:5500/Week-19/Day-5/resume.html" target="_blank">Resume</a></li>
+                <li>|</li>
+                <li><a href="http://127.0.0.1:5500/Week-19/Day-5/contact.html" target="_blank">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <a href="https://docs.google.com/document/d/1p_L80yMUsGRBddqhUJ0bm_xJmp--r8QjYRO_vT6Of_U/edit?tab=t.0#heading=h.psgxfrbodap9">
+            <img src="images/Resume.png" alt="resume">
+        </a>
+    </div>
+</body>
+</html>
